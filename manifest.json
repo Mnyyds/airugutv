@@ -1,0 +1,21 @@
+{
+  "id": "airugutv",
+  "name": "入骨短剧",
+  "version": "1.0.0",
+  "description": "成人短剧 · 分类浏览 · 在线搜索",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "airugutv.com",
+    "*.airugutv.com",
+    "vods3.v3v7ye3zj3eon9cfcm.com",
+    "*.v3v7ye3zj3eon9cfcm.com",
+    "txmov2.a.kwimgs.com",
+    "*.kwimgs.com"
+  ],
+  "capabilities": ["search"],
+  "aliases": ["入骨", "airugutv", "入骨短剧"],
+  "allowEmptyCatalog": true,
+  "baseUrl": "https://airugutv.com"
+}
